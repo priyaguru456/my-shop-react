@@ -1,0 +1,57 @@
+/* Navbar styling */
+.navbar {
+  width: 100%;
+  height: 80px; /* fixed height */
+  background: linear-gradient(to right, #2563eb, #4f46e5); /* blue → indigo gradient */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 1.5rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #facc15; /* yellow on hover */
+}
+
+/* Footer styling */
+.footer {
+  width: 100%;
+  height: 100px; /* fixed height */
+  background-color: #111827; /* dark gray */
+  color: #d1d5db; /* light gray text */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  padding: 1rem 2rem;
+  margin-top: 2rem;
+}
+
+.footer p {
+  margin: 0.2rem 0;
+}
+
+.footer p:first-child {
+  font-size: 0.9rem;
+}
+
+.footer p:last-child {
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+}
