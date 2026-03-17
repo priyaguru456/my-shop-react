@@ -1,12 +1,47 @@
-# React + Vite
+My Shop
+📌 Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My Shop is a modern e-commerce web application built with React that allows users to browse products, view product details, add items to cart, and manage their shopping experience through a clean and responsive interface.
 
-Currently, two official plugins are available:
+The project demonstrates React component-based architecture, state management, and dynamic UI updates, making it a practical example of building an interactive online shopping platform.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
 
-## Expanding the ESLint configuration
+🛍 Product Listing – Browse available products
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔍 Product Details – View detailed information about each product
+
+🛒 Shopping Cart – Add and manage products in the cart
+
+❤️ Wishlist – Save favorite products
+
+📱 Responsive Design – Works on desktop and mobile devices
+
+⚡ Fast UI – Dynamic and interactive interface using React
+
+🛠 Tech Stack
+
+Frontend: React.js
+
+Language: JavaScript (ES6+)
+
+Styling: CSS / Bootstrap / Tailwind CSS
+
+Routing: React Router
+
+State Management: React Hooks (useState, useEffect)
+
+png
+💡 Future Improvements
+
+Add user authentication
+
+Integrate payment gateway
+
+Connect with backend API
+
+Add order tracking system
+
+👨‍💻 Author
+
+Developed by Priya Guru
